@@ -10,7 +10,6 @@ from model import *
 from sam import SAM
 from FriendlySAM import FriendlySAM
 from D_FriendlySAM import D_FriendlySAM
-from D_ASAM import D_ASAM
 from D_SAM import D_SAM
 from scipy.io import savemat
 import os
